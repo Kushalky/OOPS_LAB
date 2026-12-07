@@ -45,5 +45,7 @@ public class lab9 {
 
         c1.start();
         c2.start();
+        System.out.println("KUSHAL K Y");
+        System.out.println("1WN25CS118");
     }
 }
